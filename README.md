@@ -230,7 +230,7 @@ The Limboto Watershed is a tropical watershed characterized by:
 If you use this workflow, please cite:
 
 ```text
-Your paper citation here
+Djuraini, M. F. (2026). Satellite Precipitation Product Evaluation Framework for Tropical Watersheds Using Multi-Metric Spatial Analysis Approach. Zenodo. https://doi.org/10.5281/zenodo.20189645
 ```
 
 ---
