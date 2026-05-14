@@ -239,7 +239,6 @@ Your paper citation here
 
 Moh. Fahry Djuraini  
 Master of Geography, Faculty of Geography, Universitas Gadjah Mada 
-mohfahrydjuraini@mail.ugm.ac.id
 
 ---
 
